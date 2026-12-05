@@ -3,7 +3,7 @@
    Everything marked (EDIT) is placeholder text/numbers.
    ============================================================ */
 const SITE = {
-  name: "2025 - 2026 Lyra & Friends Rescue",                       // (EDIT) foundation name
+  name: "Lyra & Friends Rescue",                       // (EDIT) foundation name
   location: "Mubende - Uganda",                            // (EDIT)
   headline: "Give rescued cats a safe home and a full bowl",
   subhead: "We are raising funds to build a permanent shelter and keep every rescued cat fed, vaccinated and loved.",
