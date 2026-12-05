@@ -13,7 +13,7 @@ const SITE = {
     raised: 260,          // (EDIT) update as donations arrive
     donors: 38,            // (EDIT) number of donors so far
     currency: "£",
-    ugxRate: 4800,         // (EDIT) 1 GBP in UGX, used to show Mobile Money amounts
+    ugxRate: 5559.68,         // (EDIT) 1 GBP in UGX, used to show Mobile Money amounts
     split: [               // (EDIT) where the money goes, percentages add to 100
       { label: "Shelter Building", pct: 65 },
       { label: "Vaccines, Food and feeding", pct: 35 }
@@ -21,26 +21,26 @@ const SITE = {
   },
 
   story: {
-    catName: "Aluk",                               // (EDIT) the featured cat
-    title: "Aluk was found with nowhere to go",    // (EDIT)
+    catName: "Lyra",                               // (EDIT) the featured cat
+    title: "Lyra was found with nowhere to go",    // (EDIT)
     paragraphs: [
-      "Aluk was found thin and shivering beside a roadside. Today he is eating well and learning to trust people again.",
-      "Right now, too many cats like him share crowded space. A proper shelter means every cat gets shelter, safety and care."
+      "Lyra was found thin and shivering beside on the muddy roadside against a hard concrete. She didn't have strength to even run.  I thought she could not make it by the time, the vet said she had gotten an infection but luckily she survived after treatment. Yet Lyra's survival wasn't the  end of the story; it was the spark.",
+      "One rescue became five, five became twenty. Today, more than fifty cat lives beat because of Lyra. Every bowl filled, every fever broken and every second chance given carries the miracle of Lyra - proving that when love meets action, a single rescue can become a lifeline for an entire community.",
     ]
   },
 
   images: [                                         // (EDIT) replace files in /images, keep names or change here
     { src: "images/cat-1.jpg", alt: "Rescued cats at shelter", caption: "Safe at Last" },
     { src: "images/cat-2.jpg", alt: "Rescued cats feeding", caption: "Meal time" },
-    { src: "images/cat-3.jpg", alt: "Together We Can", caption: "They also BELIEVE" },
+    { src: "images/cat-3.jpg", alt: "Together We Can", caption: "They also Believe" },
     { src: "images/cat-4.jpg", alt: "The Hard Times", caption: "We are in this together" }
   ],
 
   tiers: [                                          // (EDIT) amounts in GBP and what each does
-    { gbp: 19,  does: "Feeds a cat for a week" },
-    { gbp: 49, does: "Covers vaccination for one cat and its papers" },
-    { gbp: 89, does: "Buys building equipment for the shelter" },
-    { gbp: 149, does: "Sponsors a cat's care for a month" }
+    { gbp: 89,  does: "Feeds a cat for a week" },
+    { gbp: 99, does: "Covers vaccination for one cat and its papers" },
+    { gbp: 199, does: "Buys building equipment for the shelter" },
+    { gbp: 299, does: "Sponsors a cat's care for a month" }
   ],
 
   pay: {
