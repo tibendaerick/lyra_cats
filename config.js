@@ -10,8 +10,8 @@ const SITE = {
 
   campaign: {
     target: 3543,          // goal in GBP
-    raised: 260,          // (EDIT) update as donations arrive
-    donors: 38,            // (EDIT) number of donors so far
+    raised: 267,          // (EDIT) update as donations arrive
+    donors: 39,            // (EDIT) number of donors so far
     currency: "£",
     ugxRate: 5559.68,         // (EDIT) 1 GBP in UGX, used to show Mobile Money amounts
     split: [               // (EDIT) where the money goes, percentages add to 100
@@ -37,10 +37,10 @@ const SITE = {
   ],
 
   tiers: [                                          // (EDIT) amounts in GBP and what each does
-    { gbp: 89,  does: "Feeds a cat for a week" },
-    { gbp: 99, does: "Covers vaccination for one cat and its papers" },
-    { gbp: 199, does: "Buys building equipment for the shelter" },
-    { gbp: 299, does: "Sponsors a cat's care for a month" }
+    { gbp: 85,  does: "Feeds a cat for a week" },
+    { gbp: 100, does: "Covers vaccination for one cat and its papers" },
+    { gbp: 220, does: "Buys building equipment for the shelter" },
+    { gbp: 300, does: "Sponsors a cat's care for a month" }
   ],
 
   pay: {
